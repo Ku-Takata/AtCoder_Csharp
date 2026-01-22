@@ -1,0 +1,1 @@
+﻿Console.WriteLine("いつも2525\nAtCoderくん");

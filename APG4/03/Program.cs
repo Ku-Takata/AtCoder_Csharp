@@ -1,0 +1,1 @@
+﻿Console.WriteLine(1 * 100 * (100+1) / 2);
